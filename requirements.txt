@@ -1,0 +1,21 @@
+# Suggested starting point. Add, remove, or swap whatever you want.
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+
+# Gradient boosting (pick one or both)
+xgboost>=2.0
+lightgbm>=4.3
+
+# Uplift / causal inference libraries (use whichever you prefer, or none)
+# causalml
+# econml
+# dowhy
+
+# For categorical encoding
+category-encoders>=2.6
+
+# Notebooks (optional)
+jupyter
